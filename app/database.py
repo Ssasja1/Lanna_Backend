@@ -2,7 +2,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
 # Configuración para MySQL con credenciales root:root
-DATABASE_URL = "mysql+pymysql://root:root@localhost/lana-app?charset=utf8mb4"
+DATABASE_URL = "mysql+pymysql://root:@localhost/lana-app?charset=utf8mb4"
 
 # Crear el motor de SQLAlchemy
 engine = create_engine(
